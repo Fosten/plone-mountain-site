@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Unpin plone.autoinclude [fosten]
 - Bump node from 24 to 26 [fosten]
 - Pin @react-spectrum/utils to prevent React Aria dependency drift in Volto snapshots [fosten]
 - Replace @collective/volto-form-block, collective.volto.formsupport with @plone/volto-form-block, plone.formblock, collective.volto.otp [fosten]
